@@ -1,0 +1,326 @@
+[2025-04-21 22:06:46] cURL Error: URL rejected: Malformed input to a URL function
+[2025-04-21 22:06:46] Error: URL rejected: Malformed input to a URL function
+[2025-04-21 22:09:05] [INFO] API Key loaded successfully
+[2025-04-21 22:09:05] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpDEC7.tmp","error":0,"size":666743}
+[2025-04-21 22:09:05] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a5e13b01d.jpg
+[2025-04-21 22:09:05] [INFO] Database record created with ID: 7
+[2025-04-21 22:09:05] [INFO] Image encoded successfully
+[2025-04-21 22:09:05] [INFO] Sending request to Gemini API
+[2025-04-21 22:09:05] [ERROR] cURL Error: URL rejected: Malformed input to a URL function
+[2025-04-21 22:09:05] [ERROR] #0 {main}
+[2025-04-21 22:11:07] [INFO] API Key loaded successfully
+[2025-04-21 22:11:07] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpBE17.tmp","error":0,"size":666743}
+[2025-04-21 22:11:07] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a65be2ea2.jpg
+[2025-04-21 22:11:07] [INFO] Database record created with ID: 8
+[2025-04-21 22:11:07] [INFO] Image encoded successfully
+[2025-04-21 22:11:07] [INFO] Sending request to Gemini API
+[2025-04-21 22:12:29] [INFO] API Key loaded successfully
+[2025-04-21 22:12:29] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpFDCC.tmp","error":0,"size":666743}
+[2025-04-21 22:12:29] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a6adbcf5c.jpg
+[2025-04-21 22:12:29] [INFO] Database record created with ID: 9
+[2025-04-21 22:12:29] [INFO] Image encoded successfully
+[2025-04-21 22:12:29] [INFO] Sending request to Gemini API
+[2025-04-21 22:14:11] [INFO] API Key loaded successfully
+[2025-04-21 22:14:11] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php8AA7.tmp","error":0,"size":666743}
+[2025-04-21 22:14:11] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a7135b612.jpg
+[2025-04-21 22:14:11] [INFO] Database record created with ID: 10
+[2025-04-21 22:14:11] [INFO] Image encoded successfully
+[2025-04-21 22:14:11] [INFO] Sending request to Gemini API
+[2025-04-21 22:14:18] [INFO] API Text Response: ```json
+{
+  "name": "Tiphia wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects.  They are often associated with scarab beetle grubs, which they parasitize.  Adults are generally solitary and not considered directly harmful to plants themselves.  However, their presence can indicate a larger scarab beetle grub infestation.",
+  "treatments": [
+    "Monitor for scarab beetle grubs.  If a significant infestation is present, consider cultural controls such as crop rotation or soil improvement to reduce grub populations.",
+    "For severe infestations, biological control methods such as introducing beneficial nematodes or other natural enemies of scarab beetles may be effective.",
+    "Chemical control is generally not recommended for Tiphia wasps or scarab beetles unless the infestation is exceptionally severe and impacting crop yields significantly.  If chemical control is considered, consult with a local agricultural extension office for recommendations on appropriate insecticides and application methods."
+  ]
+}
+```
+
+[2025-04-21 22:14:18] [INFO] Pest identified: {"name":"Tiphia wasp","confidence":0.95,"description":"The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects.  They are often associated with scarab beetle grubs, which they parasitize.  Adults are generally solitary and not considered directly harmful to plants themselves.  However, their presence can indicate a larger scarab beetle grub infestation.","treatments":["Monitor for scarab beetle grubs.  If a significant infestation is present, consider cultural controls such as crop rotation or soil improvement to reduce grub populations.","For severe infestations, biological control methods such as introducing beneficial nematodes or other natural enemies of scarab beetles may be effective.","Chemical control is generally not recommended for Tiphia wasps or scarab beetles unless the infestation is exceptionally severe and impacting crop yields significantly.  If chemical control is considered, consult with a local agricultural extension office for recommendations on appropriate insecticides and application methods."]}
+[2025-04-21 22:14:18] [INFO] Results saved to database successfully
+[2025-04-21 22:15:49] [INFO] API Key loaded successfully
+[2025-04-21 22:15:49] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php8BC.tmp","error":0,"size":666743}
+[2025-04-21 22:15:49] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a7752e7d0.jpg
+[2025-04-21 22:15:49] [INFO] Database record created with ID: 11
+[2025-04-21 22:15:49] [INFO] Image encoded successfully
+[2025-04-21 22:15:49] [INFO] Sending request to Gemini API
+[2025-04-21 22:15:54] [INFO] API Text Response: ```json
+{
+  "name": "Tiphia wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetle grubs.  They are not directly harmful to plants themselves, but they can indirectly benefit plants by controlling populations of root-feeding beetle larvae that can damage plant roots.  The specific species cannot be determined from the image alone.",
+  "treatments": []
+}
+```
+
+[2025-04-21 22:15:54] [INFO] Pest identified: {"name":"Tiphia wasp","confidence":0.95,"description":"The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetle grubs.  They are not directly harmful to plants themselves, but they can indirectly benefit plants by controlling populations of root-feeding beetle larvae that can damage plant roots.  The specific species cannot be determined from the image alone.","treatments":[]}
+[2025-04-21 22:15:54] [INFO] Results saved to database successfully
+[2025-04-21 22:16:32] [INFO] API Key loaded successfully
+[2025-04-21 22:16:32] [INFO] File upload received: {"name":"images.jpg","full_path":"images.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpB27A.tmp","error":0,"size":12807}
+[2025-04-21 22:16:32] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a7a09a7ab.jpg
+[2025-04-21 22:16:32] [INFO] Database record created with ID: 12
+[2025-04-21 22:16:32] [INFO] Image encoded successfully
+[2025-04-21 22:16:32] [INFO] Sending request to Gemini API
+[2025-04-21 22:16:35] [INFO] API Text Response: ```json
+{
+  "name": "Japanese Beetles",
+  "confidence": 0.95,
+  "description": "The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves by consuming the leaf tissue between the veins, as seen in the image.  They are voracious feeders and can cause significant damage to a wide variety of plants.",
+  "treatments": [
+    "Handpicking: Manually remove beetles from plants, especially in the early morning when they are less active. Dispose of them in soapy water.",
+    "Trapping: Use pheromone traps to attract and capture beetles. Note that traps may attract beetles from surrounding areas, potentially increasing infestation in the immediate vicinity.",
+    "Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.",
+    "Neem Oil: Spray neem oil on plants to deter beetles and disrupt their life cycle.  Multiple applications may be necessary.",
+    "Biological Control: Introduce beneficial nematodes (e.g., Heterorhabditis bacteriophora) into the soil to control beetle larvae.",
+    "Systemic Insecticides: Use systemic insecticides as a last resort, following label instructions carefully.  These should be used cautiously due to potential harm to beneficial insects and pollinators."
+  ]
+}
+```
+
+[2025-04-21 22:16:35] [INFO] Pest identified: {"name":"Japanese Beetles","confidence":0.95,"description":"The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves by consuming the leaf tissue between the veins, as seen in the image.  They are voracious feeders and can cause significant damage to a wide variety of plants.","treatments":["Handpicking: Manually remove beetles from plants, especially in the early morning when they are less active. Dispose of them in soapy water.","Trapping: Use pheromone traps to attract and capture beetles. Note that traps may attract beetles from surrounding areas, potentially increasing infestation in the immediate vicinity.","Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.","Neem Oil: Spray neem oil on plants to deter beetles and disrupt their life cycle.  Multiple applications may be necessary.","Biological Control: Introduce beneficial nematodes (e.g., Heterorhabditis bacteriophora) into the soil to control beetle larvae.","Systemic Insecticides: Use systemic insecticides as a last resort, following label instructions carefully.  These should be used cautiously due to potential harm to beneficial insects and pollinators."]}
+[2025-04-21 22:16:35] [INFO] Results saved to database successfully
+[2025-04-21 22:18:50] [INFO] API Key loaded successfully
+[2025-04-21 22:18:50] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpCD5C.tmp","error":0,"size":666743}
+[2025-04-21 22:18:50] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a82a99a42.jpg
+[2025-04-21 22:18:50] [INFO] Database record created with ID: 13
+[2025-04-21 22:18:50] [INFO] Image encoded successfully
+[2025-04-21 22:18:50] [INFO] Sending request to Gemini API
+[2025-04-21 22:18:55] [INFO] API Text Response: ```json
+{
+  "name": "Tiphia wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetles (like June bugs). They are not directly plant pests, but they can indirectly benefit plants by controlling populations of beetle larvae that damage roots and other plant parts.  The wasp itself does not feed on plant tissues.",
+  "treatments": []
+}
+```
+
+[2025-04-21 22:18:55] [INFO] Pest identified: {"name":"Tiphia wasp","confidence":0.95,"description":"The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetles (like June bugs). They are not directly plant pests, but they can indirectly benefit plants by controlling populations of beetle larvae that damage roots and other plant parts.  The wasp itself does not feed on plant tissues.","treatments":[]}
+[2025-04-21 22:18:55] [INFO] Results saved to database successfully
+[2025-04-21 22:19:05] [INFO] API Key loaded successfully
+[2025-04-21 22:19:05] [INFO] File upload received: {"name":"images.jpg","full_path":"images.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php759.tmp","error":0,"size":12807}
+[2025-04-21 22:19:05] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a83967b9e.jpg
+[2025-04-21 22:19:05] [INFO] Database record created with ID: 14
+[2025-04-21 22:19:05] [INFO] Image encoded successfully
+[2025-04-21 22:19:05] [INFO] Sending request to Gemini API
+[2025-04-21 22:19:09] [INFO] API Text Response: ```json
+{
+  "name": "Japanese Beetles",
+  "confidence": 0.95,
+  "description": "The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves by consuming the leaf tissue between the veins, as seen in the image.  They are voracious feeders and can cause significant damage to a wide variety of plants, including grapes, roses, and many other ornamentals and vegetables.",
+  "treatments": [
+    "Handpicking: Manually collect and destroy the beetles, especially in the early stages of infestation.",
+    "Trapping: Use pheromone traps to lure and capture beetles. Note that traps may attract beetles from surrounding areas, potentially increasing infestation in other parts of the garden.",
+    "Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.",
+    "Neem Oil: Spray neem oil on the plants to control beetle larvae and adults.  Follow product instructions carefully.",
+    "Bacillus thuringiensis (Bt):  Some formulations of Bt are effective against Japanese beetle larvae. Apply to the soil according to label instructions.",
+    "Systemic Insecticides:  Use as a last resort and only if other methods are ineffective.  Follow label instructions carefully and consider the impact on beneficial insects and pollinators."
+  ]
+}
+```
+
+[2025-04-21 22:19:09] [INFO] Pest identified: {"name":"Japanese Beetles","confidence":0.95,"description":"The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves by consuming the leaf tissue between the veins, as seen in the image.  They are voracious feeders and can cause significant damage to a wide variety of plants, including grapes, roses, and many other ornamentals and vegetables.","treatments":["Handpicking: Manually collect and destroy the beetles, especially in the early stages of infestation.","Trapping: Use pheromone traps to lure and capture beetles. Note that traps may attract beetles from surrounding areas, potentially increasing infestation in other parts of the garden.","Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.","Neem Oil: Spray neem oil on the plants to control beetle larvae and adults.  Follow product instructions carefully.","Bacillus thuringiensis (Bt):  Some formulations of Bt are effective against Japanese beetle larvae. Apply to the soil according to label instructions.","Systemic Insecticides:  Use as a last resort and only if other methods are ineffective.  Follow label instructions carefully and consider the impact on beneficial insects and pollinators."]}
+[2025-04-21 22:19:09] [INFO] Results saved to database successfully
+[2025-04-21 22:21:57] [INFO] API Key loaded successfully
+[2025-04-21 22:21:57] [INFO] File upload received: {"name":"Screenshot 2025-04-22 015146.png","full_path":"Screenshot 2025-04-22 015146.png","type":"image\/png","tmp_name":"C:\\xampp new\\tmp\\phpA835.tmp","error":0,"size":271959}
+[2025-04-21 22:21:57] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806a8e5a3156.png
+[2025-04-21 22:21:57] [INFO] Database record created with ID: 15
+[2025-04-21 22:21:57] [INFO] Image encoded successfully
+[2025-04-21 22:21:57] [INFO] Sending request to Gemini API
+[2025-04-21 22:22:03] [INFO] API Text Response: ```json
+{
+  "name": "European Corn Borer (larva)",
+  "confidence": 0.95,
+  "description": "The image shows a larva of the European Corn Borer (Ostrinia nubilalis).  This is a significant pest of maize (corn) and other plants. The larva is characterized by its light brown to tan color, numerous small dark spots along its body, and a dark head capsule.  The larva bores into the stalks and ears of corn, causing damage to the plant and reducing yield.  The presence of frass (insect excrement) is often associated with infestation.",
+  "treatments": [
+    "Monitor fields regularly for signs of infestation (e.g., holes in stalks, frass).",
+    "Use resistant corn hybrids that are less susceptible to borer damage.",
+    "Employ cultural practices such as crop rotation and timely planting to disrupt the pest's life cycle.",
+    "Consider biological control methods, such as introducing natural predators like parasitic wasps.",
+    "Apply insecticides specifically targeting corn borers, following label instructions carefully.  Consider using insecticides only when necessary and at the appropriate growth stage to minimize environmental impact.  Bacillus thuringiensis (Bt) is a biological insecticide option.",
+    "Remove and destroy infested plant material to reduce the overwintering population."
+  ]
+}
+```
+
+[2025-04-21 22:22:03] [INFO] Pest identified: {"name":"European Corn Borer (larva)","confidence":0.95,"description":"The image shows a larva of the European Corn Borer (Ostrinia nubilalis).  This is a significant pest of maize (corn) and other plants. The larva is characterized by its light brown to tan color, numerous small dark spots along its body, and a dark head capsule.  The larva bores into the stalks and ears of corn, causing damage to the plant and reducing yield.  The presence of frass (insect excrement) is often associated with infestation.","treatments":["Monitor fields regularly for signs of infestation (e.g., holes in stalks, frass).","Use resistant corn hybrids that are less susceptible to borer damage.","Employ cultural practices such as crop rotation and timely planting to disrupt the pest's life cycle.","Consider biological control methods, such as introducing natural predators like parasitic wasps.","Apply insecticides specifically targeting corn borers, following label instructions carefully.  Consider using insecticides only when necessary and at the appropriate growth stage to minimize environmental impact.  Bacillus thuringiensis (Bt) is a biological insecticide option.","Remove and destroy infested plant material to reduce the overwintering population."]}
+[2025-04-21 22:22:03] [INFO] Results saved to database successfully
+[2025-04-22 00:02:18] [INFO] API Key loaded successfully
+[2025-04-22 00:02:18] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php862A.tmp","error":0,"size":666743}
+[2025-04-22 00:02:18] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806c06a4d16b.jpg
+[2025-04-22 00:02:18] [INFO] Database record created with ID: 16
+[2025-04-22 00:02:18] [INFO] Image encoded successfully
+[2025-04-22 00:02:18] [INFO] Sending request to Gemini API
+[2025-04-22 00:02:23] [INFO] API Text Response: ```json
+{
+  "name": "Insect (likely a parasitic wasp)",
+  "confidence": 0.95,
+  "description": "The image shows a pinned insect specimen, which appears to be a type of wasp.  The exact species cannot be determined from the image alone.  Many wasp species are parasitic, meaning their larvae develop inside other insects (hosts), eventually killing them.  Whether this particular wasp is a pest depends entirely on what its host is. If the host is a pest insect, the wasp could be considered a beneficial insect. If the host is a beneficial insect, the wasp could be considered a pest.",
+  "treatments": []
+}
+```
+
+[2025-04-22 00:02:23] [INFO] Pest identified: {"name":"Insect (likely a parasitic wasp)","confidence":0.95,"description":"The image shows a pinned insect specimen, which appears to be a type of wasp.  The exact species cannot be determined from the image alone.  Many wasp species are parasitic, meaning their larvae develop inside other insects (hosts), eventually killing them.  Whether this particular wasp is a pest depends entirely on what its host is. If the host is a pest insect, the wasp could be considered a beneficial insect. If the host is a beneficial insect, the wasp could be considered a pest.","treatments":[]}
+[2025-04-22 00:02:23] [INFO] Results saved to database successfully
+[2025-04-22 00:02:37] [INFO] API Key loaded successfully
+[2025-04-22 00:02:37] [INFO] File upload received: {"name":"images.jpg","full_path":"images.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpD12E.tmp","error":0,"size":12807}
+[2025-04-22 00:02:37] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6806c07d6d014.jpg
+[2025-04-22 00:02:37] [INFO] Database record created with ID: 17
+[2025-04-22 00:02:37] [INFO] Image encoded successfully
+[2025-04-22 00:02:37] [INFO] Sending request to Gemini API
+[2025-04-22 00:02:41] [INFO] API Text Response: ```json
+{
+  "name": "Japanese Beetles",
+  "confidence": 0.95,
+  "description": "The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, which creates a skeletonized appearance on leaves, leaving only the veins intact, as seen in the image.  The beetles feed on a wide variety of plants, including roses, grapes, and many other ornamentals and vegetables.",
+  "treatments": [
+    "Handpick beetles from plants, especially in the morning when they are less active. Dispose of them in soapy water.",
+    "Use traps strategically.  Note that traps can attract beetles from surrounding areas, potentially increasing infestation in some cases.",
+    "Apply insecticidal soap or neem oil to affected plants. Repeat applications as needed, following product instructions.",
+    "Consider using Bacillus thuringiensis (Bt) products specifically targeting Japanese beetles. These are biological controls with less impact on beneficial insects.",
+    "For severe infestations, consult a local agricultural extension office or pest control professional for recommendations on chemical controls.  Chemical control should be a last resort due to potential harm to beneficial insects and the environment."
+  ]
+}
+```
+
+[2025-04-22 00:02:41] [INFO] Pest identified: {"name":"Japanese Beetles","confidence":0.95,"description":"The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, which creates a skeletonized appearance on leaves, leaving only the veins intact, as seen in the image.  The beetles feed on a wide variety of plants, including roses, grapes, and many other ornamentals and vegetables.","treatments":["Handpick beetles from plants, especially in the morning when they are less active. Dispose of them in soapy water.","Use traps strategically.  Note that traps can attract beetles from surrounding areas, potentially increasing infestation in some cases.","Apply insecticidal soap or neem oil to affected plants. Repeat applications as needed, following product instructions.","Consider using Bacillus thuringiensis (Bt) products specifically targeting Japanese beetles. These are biological controls with less impact on beneficial insects.","For severe infestations, consult a local agricultural extension office or pest control professional for recommendations on chemical controls.  Chemical control should be a last resort due to potential harm to beneficial insects and the environment."]}
+[2025-04-22 00:02:41] [INFO] Results saved to database successfully
+[2025-04-22 20:44:22] [INFO] API Key loaded successfully
+[2025-04-22 20:44:22] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpAE06.tmp","error":0,"size":666743}
+[2025-04-22 20:44:22] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807e38634c4e.jpg
+[2025-04-22 20:44:22] [INFO] Database record created with ID: 18
+[2025-04-22 20:44:22] [INFO] Image encoded successfully
+[2025-04-22 20:44:22] [INFO] Sending request to Gemini API
+[2025-04-22 20:44:29] [INFO] API Text Response: ```json
+{
+  "name": "Tiphia wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetle grubs. They are not directly harmful to plants themselves, but they can indirectly benefit plants by controlling populations of root-feeding beetle larvae that damage plant roots.  The specific species cannot be determined from the image alone.",
+  "treatments": []
+}
+```
+
+[2025-04-22 20:44:29] [INFO] Pest identified: {"name":"Tiphia wasp","confidence":0.95,"description":"The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects, typically scarab beetle grubs. They are not directly harmful to plants themselves, but they can indirectly benefit plants by controlling populations of root-feeding beetle larvae that damage plant roots.  The specific species cannot be determined from the image alone.","treatments":[]}
+[2025-04-22 20:44:29] [INFO] Results saved to database successfully
+[2025-04-22 20:55:44] [INFO] API Key loaded successfully
+[2025-04-22 20:55:44] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php16B4.tmp","error":0,"size":666743}
+[2025-04-22 20:55:44] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807e63051787.jpg
+[2025-04-22 20:55:44] [INFO] Database record created with ID: 19
+[2025-04-22 20:55:44] [INFO] Image encoded successfully
+[2025-04-22 20:55:44] [INFO] Sending request to Gemini API
+[2025-04-22 20:55:56] [INFO] API Text Response: ```json
+{
+  "name": "Scoliidae Wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Scoliidae wasp.  Scoliid wasps are solitary wasps, generally large and robust, with a distinctive appearance. They are parasitoids, meaning their larvae develop inside the larvae or pupae of other insects, usually beetle grubs.  They are not typically considered plant pests in the same way as aphids or caterpillars, as they don't directly feed on plant tissues. However, their presence can indirectly affect plant health if their host insects are significant plant pests.",
+  "treatments": []
+}
+```
+
+[2025-04-22 20:55:56] [INFO] Pest identified: {"name":"Scoliidae Wasp","confidence":0.95,"description":"The image shows a specimen of a Scoliidae wasp.  Scoliid wasps are solitary wasps, generally large and robust, with a distinctive appearance. They are parasitoids, meaning their larvae develop inside the larvae or pupae of other insects, usually beetle grubs.  They are not typically considered plant pests in the same way as aphids or caterpillars, as they don't directly feed on plant tissues. However, their presence can indirectly affect plant health if their host insects are significant plant pests.","treatments":[]}
+[2025-04-22 20:55:56] [INFO] Results saved to database successfully
+[2025-04-22 21:27:29] [INFO] API Key loaded successfully
+[2025-04-22 21:27:29] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php2705.tmp","error":0,"size":666743}
+[2025-04-22 21:27:29] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807eda105e1e.jpg
+[2025-04-22 21:27:29] [INFO] Database record created with ID: 20
+[2025-04-22 21:27:29] [INFO] Image encoded successfully
+[2025-04-22 21:27:29] [INFO] Sending request to Gemini API
+[2025-04-22 21:27:34] [INFO] API Text Response: ```json
+{
+  "name": "Scoliidae Wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Scoliidae wasp.  Scoliidae are a family of solitary wasps, many of which are parasitoids of scarab beetle larvae.  They are generally not considered agricultural pests, as they do not directly harm plants.  Instead, their larvae feed on the larvae of other insects, often those that are considered pests themselves.  The adult wasp is characterized by its robust body, often with black and yellow or orange markings, and its relatively long legs. The image shows the characteristic features of this family.",
+  "treatments": []
+}
+```
+
+[2025-04-22 21:27:34] [INFO] Pest identified: {"name":"Scoliidae Wasp","confidence":0.95,"description":"The image shows a specimen of a Scoliidae wasp.  Scoliidae are a family of solitary wasps, many of which are parasitoids of scarab beetle larvae.  They are generally not considered agricultural pests, as they do not directly harm plants.  Instead, their larvae feed on the larvae of other insects, often those that are considered pests themselves.  The adult wasp is characterized by its robust body, often with black and yellow or orange markings, and its relatively long legs. The image shows the characteristic features of this family.","treatments":[]}
+[2025-04-22 21:27:34] [INFO] Results saved to database successfully
+[2025-04-22 21:27:45] [INFO] API Key loaded successfully
+[2025-04-22 21:27:45] [INFO] File upload received: {"name":"images.jpg","full_path":"images.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php6817.tmp","error":0,"size":12807}
+[2025-04-22 21:27:45] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807edb1a47cc.jpg
+[2025-04-22 21:27:45] [INFO] Database record created with ID: 21
+[2025-04-22 21:27:45] [INFO] Image encoded successfully
+[2025-04-22 21:27:45] [INFO] Sending request to Gemini API
+[2025-04-22 21:27:51] [INFO] API Text Response: ```json
+{
+  "name": "Japanese Beetles",
+  "confidence": 0.95,
+  "description": "The image shows a cluster of Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, which creates a skeletonized appearance on leaves, leaving only the veins intact, as seen in the image.  Adults feed on foliage, flowers, and fruits of a wide range of plants, causing significant damage to ornamental and agricultural crops.",
+  "treatments": [
+    "Handpick beetles from plants, especially in the early morning when they are less active. Dispose of them by drowning them in soapy water.",
+    "Use row covers to protect plants from adult beetles.",
+    "Apply insecticidal soap or neem oil to plants.  These are less toxic options than chemical insecticides.",
+    "Consider using biological controls such as milky spore disease (Bacillus popilliae) for long-term management. This is a naturally occurring bacterium that infects Japanese beetle grubs.",
+    "If infestations are severe, consult with a local agricultural extension office or pest control professional for recommendations on chemical insecticides.  Choose a product that is specifically labeled for Japanese beetles and follow all instructions carefully."
+  ]
+}
+```
+
+[2025-04-22 21:27:51] [INFO] Pest identified: {"name":"Japanese Beetles","confidence":0.95,"description":"The image shows a cluster of Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, which creates a skeletonized appearance on leaves, leaving only the veins intact, as seen in the image.  Adults feed on foliage, flowers, and fruits of a wide range of plants, causing significant damage to ornamental and agricultural crops.","treatments":["Handpick beetles from plants, especially in the early morning when they are less active. Dispose of them by drowning them in soapy water.","Use row covers to protect plants from adult beetles.","Apply insecticidal soap or neem oil to plants.  These are less toxic options than chemical insecticides.","Consider using biological controls such as milky spore disease (Bacillus popilliae) for long-term management. This is a naturally occurring bacterium that infects Japanese beetle grubs.","If infestations are severe, consult with a local agricultural extension office or pest control professional for recommendations on chemical insecticides.  Choose a product that is specifically labeled for Japanese beetles and follow all instructions carefully."]}
+[2025-04-22 21:27:51] [INFO] Results saved to database successfully
+[2025-04-22 21:34:56] [INFO] API Key loaded successfully
+[2025-04-22 21:34:56] [INFO] File upload received: {"name":"images.jpg","full_path":"images.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\phpFCA2.tmp","error":0,"size":12807}
+[2025-04-22 21:34:56] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807ef60de870.jpg
+[2025-04-22 21:34:56] [INFO] Database record created with ID: 22
+[2025-04-22 21:34:56] [INFO] Image encoded successfully
+[2025-04-22 21:34:56] [INFO] Sending request to Gemini API
+[2025-04-22 21:35:01] [INFO] API Text Response: ```json
+{
+  "name": "Japanese Beetles",
+  "confidence": 0.95,
+  "description": "The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves where they consume the leaf tissue between the veins, leaving behind a lacy network of veins.  They are voracious feeders and can severely damage a wide variety of plants, including grapes, roses, and many other ornamentals and vegetables.",
+  "treatments": [
+    "Handpicking: Manually remove beetles from plants, especially in the morning when they are less active. Dispose of them in soapy water.",
+    "Trapping: Use pheromone traps to lure and capture beetles.  Note that traps may attract beetles from surrounding areas, potentially increasing infestation in some cases.",
+    "Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.",
+    "Neem Oil: Spray plants with neem oil, a natural insecticide that disrupts the beetle's life cycle.",
+    "Bacillus thuringiensis (Bt):  Apply a Bt-based insecticide specifically targeting Japanese beetles. This is a biological control option.",
+    "Systemic Insecticides: Use systemic insecticides as a last resort, following label instructions carefully.  These are more effective against larvae in the soil.  Consider the environmental impact before using these.",
+    "Cultural Controls: Maintain healthy plants through proper watering and fertilization.  Strong, healthy plants are less susceptible to damage."
+  ]
+}
+```
+
+[2025-04-22 21:35:01] [INFO] Pest identified: {"name":"Japanese Beetles","confidence":0.95,"description":"The image shows multiple adult Japanese beetles (Popillia japonica) feeding on a leaf.  These beetles are metallic green with copper-colored wing covers.  They are known for their characteristic feeding pattern, creating skeletonized leaves where they consume the leaf tissue between the veins, leaving behind a lacy network of veins.  They are voracious feeders and can severely damage a wide variety of plants, including grapes, roses, and many other ornamentals and vegetables.","treatments":["Handpicking: Manually remove beetles from plants, especially in the morning when they are less active. Dispose of them in soapy water.","Trapping: Use pheromone traps to lure and capture beetles.  Note that traps may attract beetles from surrounding areas, potentially increasing infestation in some cases.","Insecticidal Soap: Apply insecticidal soap directly to the beetles. Repeat applications as needed.","Neem Oil: Spray plants with neem oil, a natural insecticide that disrupts the beetle's life cycle.","Bacillus thuringiensis (Bt):  Apply a Bt-based insecticide specifically targeting Japanese beetles. This is a biological control option.","Systemic Insecticides: Use systemic insecticides as a last resort, following label instructions carefully.  These are more effective against larvae in the soil.  Consider the environmental impact before using these.","Cultural Controls: Maintain healthy plants through proper watering and fertilization.  Strong, healthy plants are less susceptible to damage."]}
+[2025-04-22 21:35:01] [INFO] Results saved to database successfully
+[2025-04-22 21:39:28] [INFO] API Key loaded successfully
+[2025-04-22 21:39:28] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php20D5.tmp","error":0,"size":666743}
+[2025-04-22 21:39:28] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_6807f0704ebb1.jpg
+[2025-04-22 21:39:28] [INFO] Database record created with ID: 23
+[2025-04-22 21:39:28] [INFO] Image encoded successfully
+[2025-04-22 21:39:28] [INFO] Sending request to Gemini API
+[2025-04-22 21:39:33] [INFO] API Text Response: ```json
+{
+  "name": "Scoliidae Wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Scoliidae wasp.  Scoliid wasps are solitary wasps, generally not considered agricultural pests.  They are parasitoids, meaning their larvae feed on the larvae of other insects, primarily scarab beetle grubs.  While they can sting, they are not typically aggressive towards humans unless provoked.",
+  "treatments": []
+}
+```
+
+[2025-04-22 21:39:33] [INFO] Pest identified: {"name":"Scoliidae Wasp","confidence":0.95,"description":"The image shows a specimen of a Scoliidae wasp.  Scoliid wasps are solitary wasps, generally not considered agricultural pests.  They are parasitoids, meaning their larvae feed on the larvae of other insects, primarily scarab beetle grubs.  While they can sting, they are not typically aggressive towards humans unless provoked.","treatments":[]}
+[2025-04-22 21:39:33] [INFO] Results saved to database successfully
+[2025-04-25 09:19:06] [INFO] API Key loaded successfully
+[2025-04-25 09:19:06] [INFO] File upload received: {"name":"Sceliphron_and_pest.jpg","full_path":"Sceliphron_and_pest.jpg","type":"image\/jpeg","tmp_name":"C:\\xampp new\\tmp\\php791E.tmp","error":0,"size":666743}
+[2025-04-25 09:19:06] [INFO] File saved successfully: C:\xampp new\htdocs\plantpal\Plantpal/uploads/pests/pest_680b376a0a78c.jpg
+[2025-04-25 09:19:06] [INFO] Database record created with ID: 28
+[2025-04-25 09:19:06] [INFO] Image encoded successfully
+[2025-04-25 09:19:06] [INFO] Sending request to Gemini API
+[2025-04-25 09:19:10] [INFO] API Text Response: ```json
+{
+  "name": "Tiphia wasp",
+  "confidence": 0.95,
+  "description": "The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects.  They are often associated with scarab beetle grubs in the soil.  While not directly a plant pest themselves, their presence can indicate a soil pest problem. The specific species cannot be determined from the image alone.",
+  "treatments": [
+    "Monitor for scarab beetle grubs (the Tiphia wasp's host): Look for signs of grub damage to plant roots.",
+    "If scarab beetle grubs are present, consider cultural controls such as crop rotation, improving soil drainage, and using beneficial nematodes to control the grubs.",
+    "Insecticides are generally not recommended for Tiphia wasps as they are beneficial insects that help control other pests.  Focus on managing the scarab beetle grub population instead."
+  ]
+}
+```
+
+[2025-04-25 09:19:10] [INFO] Pest identified: {"name":"Tiphia wasp","confidence":0.95,"description":"The image shows a specimen of a Tiphia wasp.  Tiphia wasps are parasitoids, meaning their larvae develop inside the larvae of other insects.  They are often associated with scarab beetle grubs in the soil.  While not directly a plant pest themselves, their presence can indicate a soil pest problem. The specific species cannot be determined from the image alone.","treatments":["Monitor for scarab beetle grubs (the Tiphia wasp's host): Look for signs of grub damage to plant roots.","If scarab beetle grubs are present, consider cultural controls such as crop rotation, improving soil drainage, and using beneficial nematodes to control the grubs.","Insecticides are generally not recommended for Tiphia wasps as they are beneficial insects that help control other pests.  Focus on managing the scarab beetle grub population instead."]}
+[2025-04-25 09:19:10] [INFO] Results saved to database successfully
